@@ -290,7 +290,7 @@ export default function Chatbot() {
               alignItems: 'center',
             }}
           >
-            <input
+            <input autoComplete="off"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               onKeyDown={(e) => { if (e.key === 'Enter') send(); }}

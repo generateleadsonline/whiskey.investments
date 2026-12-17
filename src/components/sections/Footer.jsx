@@ -171,7 +171,7 @@ export default function Footer() {
               {t.footer.language}
             </div>
             <div style={{ position: 'relative', marginBottom: 24 }}>
-              <select
+              <select autoComplete="off"
                 className="wi-langselect"
                 value={code}
                 onChange={(e) => setLang(e.target.value)}

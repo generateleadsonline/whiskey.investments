@@ -222,7 +222,7 @@ export default function Hero() {
                 </span>
               </div>
 
-              <input
+              <input autoComplete="off"
                 className="calc-slider"
                 type="range"
                 min={5}

@@ -128,7 +128,7 @@ export default function Calculator() {
                 </span>
               </span>
             </div>
-            <input
+            <input autoComplete="off"
               className="calc-slider calc-slider-dark"
               type="range"
               min={5}
@@ -276,7 +276,7 @@ export default function Calculator() {
                 {fmt(t.calculator.years, { n: years })}
               </span>
             </div>
-            <input
+            <input autoComplete="off"
               className="calc-slider calc-slider-dark"
               type="range"
               min={5}
